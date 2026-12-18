@@ -1,0 +1,13 @@
+*.eml
+*.mbox
+*.msg
+*.pst
+*.log
+*.har
+.env*
+*.pem
+*.zip
+private/
+raw/
+.DS_Store
+Thumbs.db
