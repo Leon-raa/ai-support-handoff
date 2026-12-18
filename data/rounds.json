@@ -1,0 +1,56 @@
+[
+  {
+    "round": 1,
+    "request_offset_s": 0,
+    "reply_offset_s": 46,
+    "ai_assistance_disclosed": true,
+    "human_review": "not_reported",
+    "product_referral": "not_reported",
+    "en": {
+      "title": "Feature proposal",
+      "request": "A parent wanted a supervised study mode for ages 6–12, approval before each question and local curriculum support. The proposal asked for review by the education and child safety teams.",
+      "reply": "Support explained its current age rules, offered help with existing study settings and said it had no public information about the proposed feature or pilot."
+    },
+    "ru": {
+      "title": "Идея новой функции",
+      "request": "Родитель предложил режим для детей 6–12 лет с одобрением каждого вопроса взрослым и привязкой к местной школьной программе. Попросил передать предложение командам образования и детской безопасности.",
+      "reply": "Поддержка объяснила действующие возрастные правила, предложила помощь с учебными настройками и сообщила, что у неё нет публичных сведений о таком режиме или пилотном проекте."
+    }
+  },
+  {
+    "round": 2,
+    "request_offset_s": 258,
+    "reply_offset_s": 300,
+    "ai_assistance_disclosed": true,
+    "human_review": "unconfirmed",
+    "product_referral": "unconfirmed",
+    "en": {
+      "title": "Request for a person",
+      "request": "The parent asked for a support specialist to join, personally review the request and confirm whether it was forwarded to the developers.",
+      "reply": "Support said it could not connect a specific member of staff or verify who reviewed the case or whether it was forwarded. It described limitations of current parental controls and offered setup help."
+    },
+    "ru": {
+      "title": "Просьба подключить человека",
+      "request": "Родитель попросил подключить сотрудника поддержки, лично рассмотреть обращение и сообщить, передано ли предложение разработчикам.",
+      "reply": "Поддержка сообщила, что не может подключить конкретного сотрудника или подтвердить, кто рассмотрел обращение и состоялась ли передача. Агент пояснил ограничения родительского контроля и предложил помощь с настройками."
+    }
+  },
+  {
+    "round": 3,
+    "request_offset_s": 2147,
+    "reply_offset_s": 2184,
+    "ai_assistance_disclosed": true,
+    "human_review": "unconfirmed",
+    "product_referral": "unconfirmed",
+    "en": {
+      "title": "Any available reviewer",
+      "request": "The parent requested review by any available support specialist, asked whether support could log a feature request and confirm referral, and requested an alternative route to a human reviewer.",
+      "reply": "The agent said it could not register a feature request with confirmation of referral or confirm human review. It suggested rating a ChatGPT response and describing the proposal in the feedback field. It gave no assurance that a person would review it."
+    },
+    "ru": {
+      "title": "Любой доступный специалист",
+      "request": "Родитель уточнил, что подойдёт любой доступный сотрудник. Он попросил зарегистрировать идею как предложение новой функции, подтвердить её передачу или подсказать другой путь к человеку.",
+      "reply": "Агент сообщил, что не может зарегистрировать запрос с подтверждением передачи продуктовой команде и не может подтвердить рассмотрение человеком. Он предложил описать идею через оценку ответа в ChatGPT. Гарантии рассмотрения сотрудником не дал."
+    }
+  }
+]

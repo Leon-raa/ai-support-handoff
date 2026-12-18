@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 496" width="1030" height="496" role="img" aria-labelledby="title desc">
+<title id="title">Что удалось подтвердить?</title><desc id="desc">Все три ответа содержат отметку об участии ИИ. Скорость ответа не определяет авторство. ПОСЛЕ ТРЕТЬЕГО ОТВЕТА. Ассистент открыл ссылку из письма. Страница сообщила о возможном участии ИИ в обращении. Последствия неизвестны.</desc>
+<rect width="1030" height="496" rx="22" fill="#102438"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="39" y="37" fill="#6fddca" font-size="16" font-weight="700">ОДНА ПЕРЕПИСКА С ПОДДЕРЖКОЙ</text>
+<text x="37" y="85" fill="#ffffff" font-size="36" font-weight="700">Что удалось подтвердить?</text>
+<text x="39" y="131" fill="#bdd4e6" font-size="19" font-weight="600">Запрос</text>
+<text x="323" y="131" fill="#bdd4e6" font-size="19" font-weight="600">Интервал</text>
+<text x="493" y="131" fill="#bdd4e6" font-size="19" font-weight="600">Рассмотрел человек</text>
+<text x="765" y="131" fill="#bdd4e6" font-size="19" font-weight="600">Передали команде</text>
+<path d="M36 146H994" stroke="#365064"/>
+<text x="39" y="182" fill="#f5faff" font-size="21" font-weight="600">Новая функция</text>
+<text x="323" y="182" fill="#82e0cf" font-size="22" font-weight="700">46 с</text>
+<text x="493" y="182" fill="#bdd4e6" font-size="20" font-weight="500">Нет сведений</text>
+<text x="765" y="182" fill="#bdd4e6" font-size="20" font-weight="500">Нет сведений</text>
+<path d="M36 201H994" stroke="#365064"/>
+<text x="39" y="238" fill="#f5faff" font-size="21" font-weight="600">Участие сотрудника</text>
+<text x="323" y="238" fill="#82e0cf" font-size="22" font-weight="700">42 с</text>
+<text x="493" y="238" fill="#ffdc92" font-size="20" font-weight="500">Не подтверждено</text>
+<text x="765" y="238" fill="#ffdc92" font-size="20" font-weight="500">Не подтверждено</text>
+<path d="M36 257H994" stroke="#365064"/>
+<text x="39" y="294" fill="#f5faff" font-size="21" font-weight="600">Путь к специалисту</text>
+<text x="323" y="294" fill="#82e0cf" font-size="22" font-weight="700">37 с</text>
+<text x="493" y="294" fill="#ffdc92" font-size="20" font-weight="500">Не подтверждено</text>
+<text x="765" y="294" fill="#ffdc92" font-size="20" font-weight="500">Не подтверждено</text>
+<path d="M36 313H994" stroke="#365064"/>
+<text x="39" y="350" fill="#c1d9ec" font-size="18" font-weight="400">Все три ответа содержат отметку об участии ИИ. Скорость ответа не определяет авторство.</text>
+<path d="M0 376H1030V474Q1030 496 1008 496H22Q0 496 0 474Z" fill="#19364b"/>
+<text x="39" y="411" fill="#6fddca" font-size="16" font-weight="700">ПОСЛЕ ТРЕТЬЕГО ОТВЕТА</text>
+<text x="39" y="445" fill="#ffffff" font-size="24" font-weight="700">Ассистент открыл ссылку из письма.</text>
+<text x="39" y="474" fill="#e1f1fa" font-size="18" font-weight="400">Страница сообщила о возможном участии ИИ в обращении. Последствия неизвестны.</text>
+</g></svg>

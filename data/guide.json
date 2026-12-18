@@ -1,0 +1,25 @@
+{
+  "scope": "one_support_thread",
+  "observed_month": "2026-12",
+  "source_reply": 3,
+  "opened_after_reply": 3,
+  "elapsed_seconds_after_reply": null,
+  "source": "link_in_email_footer",
+  "page_title": "AI agent identification",
+  "public_address": "https://help.openai.com/en/ai-agent-identification",
+  "notice_observed": true,
+  "notice_meaning": "page_reported_possible_ai_assistance_on_case",
+  "correction_button_observed": true,
+  "correction_button_pressed": false,
+  "additional_support_messages_in_test": 0,
+  "separate_public_address_check": {
+    "context": "different_web_reader_without_case_parameters",
+    "result": "link_unavailable_use_support_conversation_or_email",
+    "same_session_comparison": false
+  },
+  "internal_record_verified": false,
+  "prior_flag_state": null,
+  "effect_on_routing": null,
+  "effect_on_priority": null,
+  "effect_on_human_review": null
+}
